@@ -1,0 +1,27 @@
+[29-Aug-2025 21:47:45 UTC] Original REQUEST_URI: /invoices
+[29-Aug-2025 21:47:45 UTC] Parsed path: /invoices
+[29-Aug-2025 21:47:45 UTC] Final path: /invoices
+[29-Aug-2025 21:47:45 UTC] Handling route: '/invoices' with method: POST
+[29-Aug-2025 21:48:12 UTC] Original REQUEST_URI: /invoices
+[29-Aug-2025 21:48:12 UTC] Parsed path: /invoices
+[29-Aug-2025 21:48:12 UTC] Final path: /invoices
+[29-Aug-2025 21:48:12 UTC] Handling route: '/invoices' with method: POST
+[29-Aug-2025 21:48:12 UTC] PHP Warning:  Undefined array key "client_id" in /Users/camelia/Downloads/Aplicatie-Focus-Media-main 2/api/index.php on line 1494
+[29-Aug-2025 21:48:12 UTC] PHP Warning:  Undefined array key "amount" in /Users/camelia/Downloads/Aplicatie-Focus-Media-main 2/api/index.php on line 1496
+[29-Aug-2025 21:48:12 UTC] Error creating invoice: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'client_id' cannot be null
+[29-Aug-2025 21:49:04 UTC] Original REQUEST_URI: /invoices
+[29-Aug-2025 21:49:04 UTC] Parsed path: /invoices
+[29-Aug-2025 21:49:04 UTC] Final path: /invoices
+[29-Aug-2025 21:49:04 UTC] Handling route: '/invoices' with method: POST
+[29-Aug-2025 21:49:13 UTC] Original REQUEST_URI: /invoices
+[29-Aug-2025 21:49:13 UTC] Parsed path: /invoices
+[29-Aug-2025 21:49:13 UTC] Final path: /invoices
+[29-Aug-2025 21:49:13 UTC] Handling route: '/invoices' with method: POST
+[29-Aug-2025 21:49:21 UTC] Original REQUEST_URI: /invoices
+[29-Aug-2025 21:49:21 UTC] Parsed path: /invoices
+[29-Aug-2025 21:49:21 UTC] Final path: /invoices
+[29-Aug-2025 21:49:21 UTC] Handling route: '/invoices' with method: POST
+[29-Aug-2025 21:51:28 UTC] Original REQUEST_URI: /invoices/4
+[29-Aug-2025 21:51:28 UTC] Parsed path: /invoices/4
+[29-Aug-2025 21:51:28 UTC] Final path: /invoices/4
+[29-Aug-2025 21:51:28 UTC] Handling route: '/invoices/4' with method: PUT
